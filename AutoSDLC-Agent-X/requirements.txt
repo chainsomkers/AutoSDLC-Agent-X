@@ -1,0 +1,6 @@
+langchain==0.1.12
+langgraph==0.0.26
+langchain-openai==0.0.8
+streamlit==1.32.0
+pydantic==2.6.3
+python-dotenv==1.0.1
